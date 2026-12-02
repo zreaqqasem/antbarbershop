@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useLanguage } from "./LanguageProvider";
+import Logo from "./Logo";
 import { INSTAGRAM_URL, MAPS_URL, PHONE_TEL } from "../lib/data";
 
 const HREFS = ["/#services", "/#barbers", "/#gallery", "/#visit"];
@@ -13,10 +14,8 @@ export default function Footer() {
     <footer className="border-t border-[#232326] bg-[#08080A] px-6 pb-8 pt-16 lg:px-10">
       <div className="mx-auto grid max-w-[1280px] gap-10 md:grid-cols-2 lg:grid-cols-4">
         <div>
-          <p className="font-[family-name:var(--font-display)] text-2xl tracking-[0.16em] text-[#F5F2EC]">
-            A&T BARBERSHOP
-          </p>
-          <p className="mt-1 font-[family-name:var(--font-arabic)] text-lg text-[#C9A227]">
+          <Logo className="h-24 w-auto text-[#F5F2EC]" />
+          <p className="mt-4 font-[family-name:var(--font-arabic)] text-lg text-[#C9A227]">
             حلاق عربي
           </p>
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-[#8E897F]">{t.footer.tagline}</p>

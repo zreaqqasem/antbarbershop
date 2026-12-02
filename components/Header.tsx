@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { useLanguage } from "./LanguageProvider";
 import { LANG_LABELS, LANG_ORDER } from "../lib/i18n";
 import { BOOKING_URL } from "../lib/data";
+import Logo from "./Logo";
 
 const NAV_HREFS = ["/#top", "/#services", "/#barbers", "/#gallery", "/#visit"];
 
@@ -36,10 +37,8 @@ export default function Header() {
       }`}
     >
       <div className="flex h-[72px] w-full items-center justify-between px-6 lg:px-10">
-        <Link href="/#top" className="flex cursor-pointer items-baseline gap-2.5">
-          <span className="font-[family-name:var(--font-display)] text-xl tracking-[0.18em] text-[#F5F2EC]">
-            A&T BARBERSHOP
-          </span>
+        <Link href="/#top" className="flex cursor-pointer items-center gap-3.5">
+          <Logo className="h-14 w-auto text-[#F5F2EC]" />
           <span className="hidden font-[family-name:var(--font-arabic)] text-base text-[#C9A227] sm:inline">
             حلاق عربي
           </span>

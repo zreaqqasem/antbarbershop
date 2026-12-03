@@ -1,5 +1,6 @@
 "use client";
 
+import Logo from "../Logo";
 import Link from "next/link";
 import { useRef } from "react";
 import PriceBoard from "../PriceBoard";
@@ -52,13 +53,11 @@ export default function HeroSection() {
             </span>
             {t.hero.badge}
           </span>
-          <h1
-            className="atb-rise mt-6 font-[family-name:var(--font-display)] text-6xl leading-[0.92] tracking-wide text-[#F5F2EC] lg:text-8xl"
-            style={{ animationDelay: "120ms" }}
-          >
-            {t.hero.titleA}
-            <br />
-            {t.hero.titleB}
+          <h1 className="atb-rise mt-8 text-[#F5F2EC]" style={{ animationDelay: "120ms" }}>
+            <span className="sr-only">
+              {t.hero.titleA} {t.hero.titleB}
+            </span>
+            <Logo className="h-auto w-full max-w-[21rem] lg:max-w-[30rem]" />
           </h1>
           <p
             className="atb-rise mt-3 font-[family-name:var(--font-arabic)] text-3xl text-[#C9A227]"

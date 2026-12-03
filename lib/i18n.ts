@@ -156,7 +156,7 @@ const en = {
   reviews: {
     overline: "Reviews",
     title: "Straight from the Chair",
-    subtitle: "Every review from confirmed clients on Booksy, word for word.",
+    subtitle: "4.9 stars across more than 1,200 reviews on Google, Yelp and Booksy.",
     verified: "Confirmed client · Booksy",
     with: "with",
     readAll: "Read all reviews",
@@ -362,7 +362,7 @@ const ar: Content = {
   reviews: {
     overline: "التقييمات",
     title: "كلام العملاء",
-    subtitle: "كل تقييمات العملاء المؤكدين على Booksy، كما كُتبت تماماً.",
+    subtitle: "4.9 نجمة من أكثر من 1,200 تقييم على جوجل ويلب وبوكسي.",
     verified: "عميل مؤكد · Booksy",
     with: "مع",
     readAll: "اقرأ كل التقييمات",
@@ -566,7 +566,7 @@ const es: Content = {
   reviews: {
     overline: "Reseñas",
     title: "Directo desde la silla",
-    subtitle: "Todas las reseñas de clientes confirmados en Booksy, palabra por palabra.",
+    subtitle: "4.9 estrellas en más de 1,200 reseñas en Google, Yelp y Booksy.",
     verified: "Cliente confirmado · Booksy",
     with: "con",
     readAll: "Ver todas las reseñas",
